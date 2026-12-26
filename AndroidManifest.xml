@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="studio.piano.cam" android:versionCode="5" android:versionName="1.4">
+ <uses-sdk android:minSdkVersion="33" android:targetSdkVersion="35"/>
+ <uses-permission android:name="android.permission.CAMERA"/>
+ <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+ <uses-feature android:name="android.hardware.usb.host"/>
+ <application android:label="PianoCam" android:theme="@android:style/Theme.Material.NoActionBar" android:allowBackup="false" android:icon="@drawable/icon">
+  <activity android:name=".Main" android:screenOrientation="portrait" android:configChanges="orientation|screenSize" android:exported="true" android:launchMode="singleTop">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity>
+ </application>
+</manifest>

@@ -1,0 +1,10 @@
+build/
+lib/
+*.apk*
+*.pass
+*.jks
+*.keystore
+*.mp4
+*.pcm
+*.wav
+*.zip
